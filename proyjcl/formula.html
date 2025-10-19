@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Distancia entre Dos Puntos</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            height: 100vh;
+            background-image: url('ig.png'); /* Cambia a tu imagen de fondo */
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+
+        .titulo-cuadro {
+            background-color: rgba(255, 255, 255, 0.9);
+            border: 2px solid #f7c3d0;
+            border-radius: 8px;
+            padding: 20px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+            width: 100%;
+            max-width: none;
+            text-align: center; 
+            margin-bottom: 30px;
+        }
+
+        .cuadro {
+            background-color: rgba(255, 255, 255, 0.9);
+            border: 2px solid #f7c3d0;
+            border-radius: 8px;
+            padding: 20px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+            width: 80%;
+            max-width: 600px;
+            text-align: center; 
+            margin-bottom: 30px;
+        }
+
+        h1 {
+            color: rgb(3, 3, 3);
+        }
+
+        h2 {
+            color: rgb(253, 0, 0);
+            margin-top: 20px;
+        }
+
+        h3 {
+            color: rgb(10, 34, 248);
+        }
+
+        hr {
+            width: 80%; 
+            border: none;
+            height: 2px; 
+            background-color: #f7c3d0; 
+            margin: 20px auto;
+        }
+
+        .botones {
+            margin-top: 20px;
+            display: flex;
+            justify-content: space-around;
+            width: 100%;
+            max-width: 600px;
+        }
+
+        .boton {
+            font-size: 18px; 
+            padding: 10px 20px; 
+            background-color: #f7c3d0; 
+            border: none; 
+            border-radius: 5px; 
+            cursor: pointer; 
+            transition: background-color 0.3s;
+        }
+
+        .boton:hover {
+            background-color: #e6a3a7; 
+        }
+    </style>
+</head>
+<body>
+    <div class="titulo-cuadro">
+        <h1>Fórmula</h1>
+    </div>
+    <div class="cuadro">
+        <h2>¿Cómo se Calcula la Distancia?</h2>
+        <p>Para calcular la distancia entre dos puntos en un plano cartesiano, utilizamos la siguiente fórmula:</p>
+        <h3>Fórmula:</h3>
+        <p><strong>d = √((x2 - x1)² + (y2 - y1)²)</strong></p>
+        <p>Donde:</p>
+        <ul>
+            <li><strong>d</strong>: distancia entre los puntos A y B</li>
+            <li><strong>(x1, y1)</strong>: coordenadas del punto A</li>
+            <li><strong>(x2, y2)</strong>: coordenadas del punto B</li>
+        </ul>
+    </div>
+    <div class="cuadro">
+        <h4>Ejemplo Práctico:</h4>
+        <p>Supongamos que tenemos dos puntos: A(1, 2) y B(4, 6).</p>
+        <p>Para calcular la distancia entre A y B, aplicamos la fórmula:</p>
+        <p>1. Identificamos las coordenadas:</p>
+        <p>A(1, 2) → x1 = 1, y1 = 2</p>
+        <p>B(4, 6) → x2 = 4, y2 = 6</p>
+        <p>2. Sustituimos en la fórmula:</p>
+        <p><strong>d = √((4 - 1)² + (6 - 2)²)</strong></p>
+        <p>3. Calculamos:</p>
+        <p><strong>d = √(3² + 4²) = √(9 + 16) = √25 = 5</strong></p>
+        <p>Por lo tanto, la distancia entre los puntos A(1, 2) y B(4, 6) es <strong>5 unidades</strong>.</p>
+    </div>
+    <div class="botones">
+        <a href="SAM (1).html"><button class="boton">Regresar al Menú</button></a>
+        <a href="teorema.html"><button class="boton">Página Anterior</button></a>
+       
+    </div>
+</body>
+</html>

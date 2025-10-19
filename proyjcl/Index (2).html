@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menú</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #cacaca;
+            text-align: center;
+        }
+
+        .navbar {
+            background-color: #f1eaea; /* Rosa pastel */
+            padding: 15px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+            display: inline-block; /* Centra el menú */
+            margin-top: 20px;
+        }
+
+        .navbar a {
+            color: #333;
+            text-align: center;
+            padding: 10px 20px;
+            text-decoration: none;
+            transition: background-color 0.3s, color 0.3s;
+            margin: 0 5px;
+            border-radius: 5px;
+        }
+
+        .navbar a:hover {
+            background-color: #ffb3b3; /* Rosa más claro al pasar el mouse */
+            color: #fff;
+        }
+
+        .dropdown {
+            display: inline-block;
+            position: relative;
+            margin: 0 15px; /* Espaciado entre las secciones */
+        }
+
+        .dropbtn {
+            background-color: #bac4ba; /* Verde pastel */
+            color: #333;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+            transition: background-color 0.3s;
+        }
+
+        .dropbtn:hover {
+            background-color: #959796; /* Verde más claro al pasar el mouse */
+        }
+
+        .dropdown-content {
+            display: none;
+            position: absolute;
+            background-color: #fff;
+            min-width: 160px;
+            box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+            z-index: 1;
+            border-radius: 5px;
+        }
+
+        .dropdown-content a {
+            color: #333;
+            padding: 12px 16px;
+            text-decoration: none;
+            text-align: left;
+            display: block; /* Asegura que cada enlace ocupe toda la línea */
+        }
+
+        .dropdown-content a:hover {
+            background-color: #f3adad;
+        }
+
+        .dropdown:hover .dropdown-content {
+            display: block;
+        }
+
+        h1 {
+            margin-top: 50px;
+            color: #5a5959;
+        }
+
+        img {
+            max-width: 80%; /* Ajusta el tamaño de la imagen */
+            height: auto; /* Mantiene la proporción */
+            margin-top: 40px; /* Mueve la imagen más abajo */
+            border-radius: 10px; /* Bordes redondeados */
+        }
+    </style>
+</head>
+<body>
+
+<h1>Bienvenido a la Página de Aprendizaje</h1>
+
+<div class="navbar">
+    <a href="#home">Inicio</a>
+    <div class="dropdown">
+        <button class="dropbtn">Matemáticas</button>
+        <div class="dropdown-content">
+            <a href="SAM (1).html">Menu</a>
+            <a href="pllllllll.html">Introducción</a>
+            <a href="teorema.html">Teorema de pitagoras</a>
+            <a href="formula.html">Formula</a>
+        </div>
+    </div>
+    <div class="dropdown">
+        <button class="dropbtn">Inglés</button>
+        <div class="dropdown-content">
+            <a href="ingles.html">Menu</a>
+            <a href="past.html">Past Participle</a>
+            <a href="perf.html">Perfect Participle</a>
+            <a href="FFOR.html">Since and For</a>
+        </div>
+    </div>
+    <div class="dropdown">
+        <button class="dropbtn">Contacto</button>
+        <div class="dropdown-content">
+            <a href="https://www.instagram.com/zchs.13/profilecard/?igsh=MWw4b3UybG51cDlzMQ==">Instagram</a>
+            <a href="https://www.facebook.com/share/fDftL8PVx4fCmu7n/">Facebook</a>
+            <a href="https://www.tiktok.com/@jxthe?_t=8quW15cenET&_r=1">Tik tok</a>
+        </div>
+    </div>
+</div>
+
+<center><img src="GIF.GIF" alt="Imagen de Aprendizaje" width="600"></center> <!-- Cambia el ancho según lo desees -->
+
+</body>
+</html>
+
+
